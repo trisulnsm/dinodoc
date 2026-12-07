@@ -187,4 +187,6 @@ Keep these rules in mind for a distributed deployment:
 
 This approach allows Trisul to grow with your network while still giving you a central point for analysis and dashboards.
 
-See [Distributed Domain](/docs/guide/learntrisul/concepts/)
+See [Distributed Domain](/docs/guide/learntrisul/concepts/).
+
+To run the Hub and a remote Probe in Docker containers, see [Install with Docker (Distributed)](/docs/guide/starthere/setuptrisul/install/docker).

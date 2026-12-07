@@ -3,6 +3,10 @@ import TabItem from '@theme/TabItem';
 
 
 # Distributed Domain
+
+:::note Using Docker?
+If you run the Hub and Probe from the Trisul Docker images, follow [Install with Docker (Distributed)](/docs/guide/starthere/setuptrisul/install/docker) instead. It uses the `hub_distribute.sh` and `add_probe.sh` scripts shipped in the hub image.
+:::
 ## Prerequisites
 
 **Step 1: Download Trisul**  

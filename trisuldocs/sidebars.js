@@ -84,6 +84,7 @@ const sidebars = {
                     },
                     "guide/starthere/setuptrisul/install/pkgverify",
                     "guide/starthere/setuptrisul/install/doinstall",
+                    "guide/starthere/setuptrisul/install/docker",
                     "guide/starthere/setuptrisul/install/selectmode",
                     "guide/starthere/setuptrisul/install/doupgrade",
                     "guide/starthere/setuptrisul/install/douninstall",

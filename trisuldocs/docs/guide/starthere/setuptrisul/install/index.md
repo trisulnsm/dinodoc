@@ -27,5 +27,5 @@ You can run both the `Hub` and `Probe` on the same machine (the simplest way to 
 
 Let's first see how to install all components on a single box, then look at distributed installation.
 
-This section covers how to get a *single box* installation of Trisul up and running. For distributed installation see [**Distributed Domain Concepts**](/docs/guide/learntrisul/concepts/)  
+This section covers how to get a *single box* installation of Trisul up and running. For distributed installation see [**Distributed Domain Concepts**](/docs/guide/learntrisul/concepts/). To run a Hub and a remote Probe in Docker containers, see [Install with Docker (Distributed)](/docs/guide/starthere/setuptrisul/install/docker).  
 
