@@ -40,7 +40,7 @@ Example questions, grouped by task. Change the hosts, apps and time windows to m
 | Chart | Line or pie. Line charts have zoom and pan controls. Dashboards can also hold Sankey diagrams, trees, badges and tables. |
 | PDF report | Ask for a PDF. Click **Download report**. |
 | Excel report (.xlsx) | Ask for an Excel report. Click **Download report**. |
-| Dashboard | Ask for a dashboard and approve the plan. See [Build a dashboard](./build-dashboard). |
+| Dashboard | Ask for a dashboard, check the layout preview, then click **Install dashboard**. See [Build a dashboard](./build-dashboard). |
 | Counter group | Ask for one and approve the proposal. See [Create a counter group](./create-countergroup). |
 
 ## What Trisul AI can't do

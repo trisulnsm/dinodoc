@@ -42,14 +42,14 @@ Trisul AI has three parts. They can run on one machine or on separate machines.
 ```mermaid
 flowchart LR
   U[You] -->|question| W[WebTrisul<br/>Trisul AI page]
-  W -->|"AI Endpoint IP:Port (default 8200)"| C[Trisul AI CLI]
+  W -->|"question + LLM settings<br/>AI Endpoint IP:Port (default 8200)"| C[Trisul AI CLI]
   C <-->|prompt + tool results| L[LLM provider]
   C -->|MCP tools over TRP| H[Trisul Hub<br/>stored analytics data]
   H --> C --> W --> U
 ```
 
-- **WebTrisul** shows the chat. It sends your question to the Trisul AI CLI.
-- **Trisul AI CLI** holds the LLM settings and API key. It asks the LLM what to do, then runs Trisul tools (MCP tools that use the Trisul Remote Protocol, TRP) to fetch data from the Hub.
+- **WebTrisul** shows the chat. It stores the LLM provider, model and API key for the chat page, and sends them with each question to the Trisul AI CLI.
+- **Trisul AI CLI** runs in API mode on the Hub host. It asks the LLM what to do, then runs Trisul tools (MCP tools that use the Trisul Remote Protocol, TRP) to fetch data from the Hub. For the terminal chat, it uses its own LLM settings in a `.env` file.
 - **Trisul Hub** stores the analytics data: counter groups, flows and alerts.
 - **The LLM** plans the answer and writes the reply. You choose the provider. Trisul AI works with any OpenAI-compatible LLM, commercial or self-hosted.
 
@@ -57,13 +57,13 @@ The LLM never connects to the Hub or its database directly. It only sees what th
 
 ## Data and privacy
 
-- Your LLM API key stays in the Trisul AI CLI. WebTrisul never sees it.
+- The WebTrisul chat's LLM API key is stored in **WebTrisul Options → Trisul AI** and sent to the Trisul AI API with each question. The API uses it for that question only and doesn't save it. The terminal chat's key is in the CLI's `.env` file.
 - The LLM can't read packet captures and can't bypass the Trisul analytics engine.
-- Trisul AI doesn't store your prompts, conversation history or chat transcripts, and sends no telemetry to Unleash Networks.
+- Trisul AI writes the questions asked, the tools called and errors to its log file, `trisul_ai_cli.log`.
 - The data needed to answer a question (for example, top host IPs and byte counts) goes to the LLM provider you configure. To keep all data on your network, use a self-hosted LLM.
 
-:::caution Trisul AI can change configuration when you approve it
-Most questions only read data. Some requests create things: dashboards and counter groups. For these, Trisul AI first shows a plan and waits for you to reply **ok**. Read the plan before you approve it.
+:::caution Trisul AI can change configuration
+Most questions only read data. Some requests create things. For counter groups and custom key monitors, Trisul AI first shows a proposal and creates nothing until you confirm. Read the proposal before you confirm it. Dashboards are generated right away with a layout preview, and are installed only when you click **Install dashboard**.
 :::
 
 ## Where to go next

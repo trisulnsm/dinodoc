@@ -1,12 +1,12 @@
 ---
 title: Build a dashboard with Trisul AI
 sidebar_label: Build a dashboard
-description: Describe a dashboard in plain language, approve the plan, and Trisul AI builds and installs it.
+description: Describe a dashboard in plain language, check the layout preview, and install it in WebTrisul.
 ---
 
 # Build a dashboard with Trisul AI
 
-Describe the dashboard you want. Trisul AI proposes a layout, waits for your approval, then builds the dashboard and installs it in WebTrisul. You don't need to know counter group names or module settings.
+Describe the dashboard you want. Trisul AI checks the live counter groups and keys, generates the dashboard package and shows a layout preview. Nothing is installed until you click **Install dashboard**. You don't need to know counter group names or module settings.
 
 **Before you begin:** Trisul AI is [set up](./setup), and you've selected the context the dashboard is for.
 
@@ -18,34 +18,20 @@ Describe the dashboard you want. Trisul AI proposes a layout, waits for your app
    create a network overview dashboard
    ~~~
 
-2. Read the plan. Trisul AI lists each module, its width on the 12-column grid and the data behind it.
+2. Read the layout preview in the reply. Check each module and the data behind it for issues or mistakes.
 
-   ![Dashboard plan](./img/dashboard-plan.png)
+   <!-- TODO(verify): add a screenshot of the current layout preview with its buttons. The old img/dashboard-plan.png and img/dashboard-generated.png show the earlier plan-and-reply-ok flow. -->
 
-   For a network overview it proposed eight modules in four rows:
-
-   | Row | Modules |
-   | --- | --- |
-   | 1 | **Total Bandwidth**, **Download Traffic**, **Upload Traffic** badges (width 4 each) |
-   | 2 | **Top Applications Pie Chart**, **Top Hosts Traffic Trend Chart** (width 6 each) |
-   | 3 | **Top Applications Table**, **Top Hosts Table** (width 6 each) |
-   | 4 | **Hosts to Apps Sankey** (width 12) |
-
-3. To change the plan, say what to change, for example "replace the pie chart with a bar chart". Trisul AI sends a revised plan.
-4. When the plan is right, reply `ok`.
-5. Trisul AI generates the dashboard package. Use the buttons under its reply:
+3. Use the buttons under the reply:
 
    | Button | What it does |
    | --- | --- |
    | **Preview dashboard** | Opens a preview without installing the dashboard. |
-   | **Download dashboard JSON** | Saves the dashboard package file, so you can keep it or import it on another Trisul. |
+   | **Download dashboard JSON** | Saves the dashboard package file. |
    | **Install dashboard** | Installs the dashboard in WebTrisul. |
    | **View dashboard** | Opens the installed dashboard. |
 
-   ![Dashboard generated](./img/dashboard-generated.png)
-
-
-6. Click **Install dashboard**, then **View dashboard**.
+4. If the preview is correct, click **Install dashboard**, then **View dashboard**.
 
 The dashboard belongs to the context you opened the chat from.
 
